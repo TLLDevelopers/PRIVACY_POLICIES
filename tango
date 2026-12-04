@@ -33,7 +33,19 @@ Why it's collected: This data is used to provide personalized (and non-personali
 
 Google's Policy: For more information on how Google uses data, please visit: Google's Privacy & Terms
 
-ii. Firebase (Analytics)
+ii. Meta Audience Network and Unity Ads (Advertising mediation partners)
+
+Google AdMob may request bids from other advertising networks through ad mediation. Our mediation partners that may show ads in our Service are Meta Audience Network (Meta Platforms Ireland Limited) and Unity Ads (Unity Technologies). Which network shows an ad can change over time.
+
+What they collect: these networks may collect and use data such as your device's Advertising Identifier (IDFA or GAID), approximate location derived from your IP address, device information (e.g., model, OS version), and information about your interactions with the ads, always according to the choices you make in the consent message.
+
+Why it's collected: to show and personalize ads (or non-personalized ads where you choose so), measure their effectiveness, and prevent fraud.
+
+Meta Audience Network policy: https://www.facebook.com/privacy/policy
+
+Unity Ads policy: https://unity.com/legal/privacy-policy
+
+iii. Firebase (Analytics)
 
 We use Firebase, a service provided by Google, for application analytics and to ensure stability.
 
@@ -48,7 +60,7 @@ We use the data we and our partners collect for the following purposes:
 
 To provide and maintain the core functionality of the Service (e.g., saving your progress).
 
-To serve advertisements, which support the free-to-play model (via AdMob). This includes showing rewarded video ads to earn in-game hints at your option.
+To serve advertisements, which support the free-to-play model (via AdMob and its mediation partners Meta Audience Network and Unity Ads). This includes showing rewarded video ads to earn in-game hints at your option.
 
 To monitor the usage of our Service and gather analysis or valuable information so that we can improve our Service (via Firebase Analytics).
 
