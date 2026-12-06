@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Convoy - Privacy policy / Política de privacidad</title>
+<style>
+body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;max-width:720px;margin:0 auto;padding:24px 16px;line-height:1.55;color:#1d1d1f}
+h1{font-size:1.6rem}h2{font-size:1.2rem;margin-top:1.6em}
+code{background:#f0f0f0;padding:2px 5px;border-radius:4px}
+hr{margin:2.5em 0;border:0;border-top:1px solid #ccc}
+</style>
+</head>
+<body>
+<p><a href="#es">Leer en español</a></p>
+<h1>Convoy: privacy policy</h1>
+<p><strong>App:</strong> Convoy (provisional name), group road trips on one live map for Android (<code>com.tlldevelopers.convoy</code>), by TLL Studios (TLL Developers). Last updated: 06/12/2026.</p>
+<p><strong>Controller:</strong> TLL Studios (TLL Developers). Contact: <a href="mailto:tll.developers.apps@gmail.com?subject=Convoy%20privacy">tll.developers.apps@gmail.com</a>.</p>
+
+<h2>Summary</h2>
+<p>Convoy lets the people in a trip see each other on a map. Your location is shared only when you switch it on inside a trip, only with the people who joined that trip, and it is deleted after the trip. There are no ads, no analytics and no crash-reporting services in this version.</p>
+
+<h2>Data we process</h2>
+<ul>
+<li><strong>Precise location (only while you share):</strong> while the sharing switch is on, Convoy sends your position, speed, accuracy and battery level about every 10 to 90 seconds (more often when you move, less when you are stopped or the battery is low), plus a short trail of recent positions. Convoy asks for location only &ldquo;while using the app&rdquo; and runs a foreground service with a permanent notification and a Stop button. It never asks for background location. Nothing is shared outside a trip, and sharing stops when you turn it off, press Stop, leave the trip or the trip ends.</li>
+<li><strong>Profile in the trip:</strong> the nickname, car number and color you choose, and an anonymous account identifier (Firebase Anonymous Authentication). No email, phone number or password is needed.</li>
+<li><strong>Trip data:</strong> trip name, destination, invitation code and the points you send to the group (type, optional note, position).</li>
+<li><strong>On your device only:</strong> your profile, the list of your trips, settings and a battery log of the sharing sessions. The battery log never leaves the phone.</li>
+</ul>
+
+<h2>Who sees it, and how long we keep it</h2>
+<p>Only the members of the trip (people who have the invitation code) can read the trip data, and each member can write only their own position. Data is stored in Google Firebase Realtime Database (Europe). When you leave a trip, your member entry, position and trail are deleted. When the trip owner ends the trip, nobody can share any more and the whole trip is deleted 72 hours later. Trips that are never ended expire after 7 days. We do not use the data for advertising and we do not sell it.</p>
+
+<h2>Third-party services</h2>
+<ul>
+<li><strong>Google Firebase</strong> (Authentication, Realtime Database, Hosting for invitation links): stores the data above; Google processes technical data such as IP address under its own policy. Data is encrypted in transit (TLS).</li>
+<li><strong>OpenStreetMap:</strong> map tiles are downloaded from <code>tile.openstreetmap.org</code>, which receives your IP address and the map area you view. When you search a destination, the text you type is sent to OpenStreetMap Nominatim. If you paste a Google Maps short link, the app opens that link to read the coordinates.</li>
+<li><strong>Google Maps (optional, outside the app):</strong> the &ldquo;Open in Google Maps&rdquo; button opens the Google Maps app or website with the destination.</li>
+</ul>
+
+<h2>Permissions</h2>
+<ul>
+<li>Precise location (<code>ACCESS_FINE_LOCATION</code>) while you use the app, and a foreground service of type location, to share your position with your trip.</li>
+<li>Notifications: the permanent sharing notification and alerts about shared points and cars falling behind.</li>
+<li>Internet, wake lock (keeps sharing working with the screen off) and vibration.</li>
+</ul>
+
+<h2>Children</h2>
+<p>Convoy is not directed to children under 13 and we do not knowingly collect information from them. Sharing location with a group is intended for adults and teens traveling with people they know.</p>
+
+<h2>Your rights and data deletion</h2>
+<p>You can delete your data at any time by leaving the trip in the app (this removes your member entry, position and trail), or by uninstalling the app (local data). To request deletion of anything else, write to <a href="mailto:tll.developers.apps@gmail.com?subject=Convoy%20privacy">tll.developers.apps@gmail.com</a>.</p>
+
+<h2>Changes</h2>
+<p>We may update this policy. The date at the top shows the latest version.</p>
+
+<hr>
+<div id="es" lang="es">
+<h1>Convoy: política de privacidad</h1>
+<p><strong>App:</strong> Convoy (nombre provisional), viajes en grupo por carretera con un mapa en vivo para Android (<code>com.tlldevelopers.convoy</code>), de TLL Studios (TLL Developers). Última actualización: 06/12/2026.</p>
+<p><strong>Responsable:</strong> TLL Studios (TLL Developers). Contacto: <a href="mailto:tll.developers.apps@gmail.com?subject=Convoy%20privacidad">tll.developers.apps@gmail.com</a>.</p>
+
+<h2>Resumen</h2>
+<p>Convoy permite que las personas de un viaje se vean en un mapa. Tu ubicación solo se comparte cuando tú lo activas dentro de un viaje, solo con las personas que se han unido a ese viaje, y se borra al terminar el viaje. Esta versión no tiene anuncios, ni analítica, ni servicios de informes de fallos.</p>
+
+<h2>Datos que tratamos</h2>
+<ul>
+<li><strong>Ubicación precisa (solo mientras compartes):</strong> con el interruptor de compartir activado, Convoy envía tu posición, velocidad, precisión y nivel de batería cada 10 a 90 segundos aproximadamente (más a menudo si te mueves, menos si estás parado o con poca batería), además de un rastro corto de posiciones recientes. Convoy pide la ubicación solo «mientras se usa la app» y usa un servicio en primer plano con notificación permanente y botón Parar. Nunca pide ubicación en segundo plano. Nada se comparte fuera de un viaje, y se deja de compartir al apagar el interruptor, pulsar Parar, salir del viaje o terminar el viaje.</li>
+<li><strong>Perfil en el viaje:</strong> el apodo, el número de coche y el color que eliges, y un identificador de cuenta anónimo (Firebase Authentication anónima). No hace falta correo, teléfono ni contraseña.</li>
+<li><strong>Datos del viaje:</strong> nombre del viaje, destino, código de invitación y los puntos que envías al grupo (tipo, nota opcional, posición).</li>
+<li><strong>Solo en tu dispositivo:</strong> tu perfil, la lista de tus viajes, los ajustes y un registro de batería de las sesiones de compartir. El registro de batería no sale del móvil.</li>
+</ul>
+
+<h2>Quién lo ve y cuánto tiempo lo guardamos</h2>
+<p>Solo los miembros del viaje (quienes tienen el código de invitación) pueden leer los datos del viaje, y cada miembro solo puede escribir su propia posición. Los datos se guardan en Google Firebase Realtime Database (Europa). Cuando sales de un viaje se borran tu entrada de miembro, tu posición y tu rastro. Cuando quien creó el viaje lo termina, nadie puede compartir más y el viaje completo se borra 72 horas después. Los viajes que nunca se terminan caducan a los 7 días. No usamos los datos para publicidad y no los vendemos.</p>
+
+<h2>Servicios de terceros</h2>
+<ul>
+<li><strong>Google Firebase</strong> (Authentication, Realtime Database, Hosting para los enlaces de invitación): guarda los datos anteriores; Google trata datos técnicos como la dirección IP con su propia política. Los datos se cifran en tránsito (TLS).</li>
+<li><strong>OpenStreetMap:</strong> los mosaicos del mapa se descargan de <code>tile.openstreetmap.org</code>, que recibe tu dirección IP y la zona del mapa que ves. Cuando buscas un destino, el texto que escribes se envía a OpenStreetMap Nominatim. Si pegas un enlace corto de Google Maps, la app abre ese enlace para leer las coordenadas.</li>
+<li><strong>Google Maps (opcional, fuera de la app):</strong> el botón «Abrir en Google Maps» abre la app o la web de Google Maps con el destino.</li>
+</ul>
+
+<h2>Permisos</h2>
+<ul>
+<li>Ubicación precisa (<code>ACCESS_FINE_LOCATION</code>) mientras usas la app y un servicio en primer plano de tipo ubicación, para compartir tu posición con tu viaje.</li>
+<li>Notificaciones: la notificación permanente de compartir y los avisos de puntos compartidos y de coches que se quedan atrás.</li>
+<li>Internet, mantener activo el procesador (para seguir compartiendo con la pantalla apagada) y vibración.</li>
+</ul>
+
+<h2>Menores</h2>
+<p>Convoy no está dirigido a menores de 13 años y no recogemos a sabiendas información de ellos. Compartir la ubicación con un grupo está pensado para adultos y adolescentes que viajan con gente que conocen.</p>
+
+<h2>Tus derechos y borrado de datos</h2>
+<p>Puedes borrar tus datos en cualquier momento saliendo del viaje en la app (se eliminan tu entrada de miembro, tu posición y tu rastro), o desinstalando la app (datos locales). Para pedir el borrado de cualquier otra cosa, escribe a <a href="mailto:tll.developers.apps@gmail.com?subject=Convoy%20privacidad">tll.developers.apps@gmail.com</a>.</p>
+
+<h2>Cambios</h2>
+<p>Podemos actualizar esta política. La fecha de arriba indica la última versión.</p>
+</div>
+</body>
+</html>
