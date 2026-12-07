@@ -15,14 +15,14 @@ table{border-collapse:collapse;width:100%;font-size:.92rem}td,th{border:1px soli
 <body>
 <p><a href="#es">Leer en español</a> · <a href="../terms/">Terms of use / Términos de uso</a></p>
 <h1>Alongo: privacy policy</h1>
-<p><strong>App:</strong> Alongo, group road trips on one live map, for Android (<code>com.tlldevelopers.convoy</code>), by TLL Studios (TLL Developers). Last updated: 07/12/2026 (revised: route provider changed to Google Routes API, route stored temporarily and shared with the group).</p>
+<p><strong>App:</strong> Alongo, group road trips on one live map, for Android (<code>com.tlldevelopers.convoy</code>), by TLL Studios (TLL Developers). Last updated: 07/12/2026 (revised: ads and the &ldquo;Remove ads&rdquo; purchase added; route provider changed to Google Routes API, route stored temporarily and shared with the group).</p>
 <p><strong>Controller:</strong> TLL Studios (TLL Developers). Contact: <a href="mailto:tll.developers.apps@gmail.com?subject=Alongo%20privacy">tll.developers.apps@gmail.com</a>.</p>
 
 <h2>Summary</h2>
 <ul>
 <li>Alongo lets the members of a group see each other on a map while they travel. Your precise location is shared only when you start sharing, only with the members of that group, and stops when you stop, when you arrive or when your session expires.</li>
-<li>No ads, no advertising identifiers and no sign-up (no email, phone number or password). Alongo sends crash reports and a few anonymous usage events (see &ldquo;Crash reports and anonymous usage&rdquo; below), which you can switch off in Settings.</li>
-<li>We do not sell your data. We never use it for advertising.</li>
+<li>No sign-up (no email, phone number or password). Alongo shows ads from Google AdMob on the group list and in Settings, and sometimes a full-screen ad at a stop (see &ldquo;Advertising&rdquo; below). There are never ads while you navigate, while the car is moving or on Android Auto, and a one-time purchase removes them. Alongo also sends crash reports and a few anonymous usage events, which you can switch off in Settings.</li>
+<li>We do not sell your data. Your position, your name and your group are never used to choose or show ads.</li>
 <li>Alongo is intended for people aged 16 or over.</li>
 </ul>
 
@@ -47,7 +47,7 @@ table{border-collapse:collapse;width:100%;font-size:.92rem}td,th{border:1px soli
 <p>Alongo asks for location only &ldquo;while using the app&rdquo; and runs a foreground service with a permanent notification and a Stop button while you share. It never asks for background location.</p>
 
 <h2>Who sees it</h2>
-<p>Only the members of your group can read the group data, and each member can write only their own position and data; the rules are enforced by the database. Anyone who has the group&rsquo;s invitation link or code can join it, so share it only with people you trust; admins can rotate the code (the old one stops working) and remove members. Data is stored in Google Firebase Realtime Database in Europe (europe-west1) and encrypted in transit (TLS). We do not use the data for advertising and we do not sell it.</p>
+<p>Only the members of your group can read the group data, and each member can write only their own position and data; the rules are enforced by the database. Anyone who has the group&rsquo;s invitation link or code can join it, so share it only with people you trust; admins can rotate the code (the old one stops working) and remove members. Data is stored in Google Firebase Realtime Database in Europe (europe-west1) and encrypted in transit (TLS). We do not use the group data for advertising and we do not sell it.</p>
 
 <h2>Navigation and third-party services</h2>
 <ul>
@@ -56,9 +56,20 @@ table{border-collapse:collapse;width:100%;font-size:.92rem}td,th{border:1px soli
 <li><strong>OpenFreeMap / OpenStreetMap:</strong> map tiles are downloaded from OpenFreeMap servers, which receive your IP address and the area you view. Map data &copy; OpenStreetMap contributors.</li>
 <li><strong>Google Maps Platform Routes API</strong> (Google acts as our service provider): while you share, your phone sends Google the coordinates of your position and of the group destination to calculate your route with live traffic. Google answers with the route line, distance and travel time. Alongo <strong>stores that route temporarily</strong> (line, distance, time and the moment it was calculated) in the group database and <strong>shares it with the members of your group</strong>, who see it on the map and use it to show your arrival time. It is deleted when you stop sharing or arrive and, in any case, no later than 24 hours after the trip ends. It is shown only inside Alongo to the members of your group and is not used for anything else. No name, group or code is sent to Google. Google processes the coordinates under the <a href="https://policies.google.com/privacy">Google Privacy Policy</a> and the Google Maps Platform terms.</li>
 <li><strong>Photon (search):</strong> when you search a destination, the text you type is sent to the Photon geocoder by Komoot to get suggestions and coordinates. Your name and group are not sent. If you paste a Google Maps short link, the app opens that link to read the coordinates.</li>
-<li><strong>Crash reports and anonymous usage</strong> (Firebase Crashlytics and Google Analytics for Firebase): crash traces and basic device data (model, Android version, app version) and a few events without any position, name, group or code (route started, arrival, connection lost and restored, service error, battery exemption granted or denied). Alongo does not use the advertising ID. They use a Firebase installation identifier. You can switch this off in Settings (&ldquo;Error reports and anonymous usage&rdquo;).</li>
+<li><strong>Crash reports and anonymous usage</strong> (Firebase Crashlytics and Google Analytics for Firebase): crash traces and basic device data (model, Android version, app version) and a few events without any position, name, group or code (route started, arrival, connection lost and restored, service error, battery exemption granted or denied). They use a Firebase installation identifier. You can switch this off in Settings (&ldquo;Error reports and anonymous usage&rdquo;).</li>
+<li><strong>Advertising (Google AdMob) and &ldquo;Remove ads&rdquo; (Google Play Billing):</strong> see the &ldquo;Advertising&rdquo; section below.</li>
 <li><strong>Google Maps (optional, outside the app):</strong> &ldquo;Open in Google Maps&rdquo; opens Google Maps with the destination.</li>
 <li><strong>WhatsApp and other apps:</strong> when you share an invitation or a trip card, the content you choose goes to the app you pick, under its own policy.</li>
+</ul>
+
+<h2 id="ads">Advertising</h2>
+<p>Alongo is free and shows ads from <strong>Google AdMob</strong>:</p>
+<ul>
+<li><strong>Where:</strong> a small banner at the bottom of the group list and of Settings, and sometimes a full-screen ad when you have just arrived or right before you start navigating (before the guidance begins). Ads are shown only when the vehicle is stopped (under 5 km/h). <strong>Never</strong> during turn-by-turn guidance, while the car is moving, in the trip map, on Android Auto, or in your first session. At most one full-screen ad every 15 minutes.</li>
+<li><strong>What AdMob receives:</strong> to serve and measure ads, the Google Mobile Ads SDK collects your <strong>advertising ID</strong> (if you have not reset or deleted it in Android settings), IP address, approximate location derived from it, device and app information, and ad interactions (impressions, clicks), and may use cookies or similar identifiers. Alongo <strong>does not send AdMob your precise position, your name, your group or any group data</strong>.</li>
+<li><strong>Consent:</strong> in the EEA, the United Kingdom and Switzerland, Alongo asks for your consent with Google&rsquo;s consent form (UMP, a certified consent management platform) before showing ads, and you can change your choice at any time in <strong>Settings &gt; Ad privacy options</strong>. Elsewhere, ads can be personalised; you can opt out in Android settings (Google &gt; Ads) or reset your advertising ID.</li>
+<li><strong>Remove ads:</strong> a one-time purchase through Google Play removes banners and full-screen ads. Payment is handled entirely by Google Play; Alongo never sees your payment details, only whether the purchase is valid. Use &ldquo;Restore purchase&rdquo; in Settings after reinstalling.</li>
+<li>More information: <a href="https://policies.google.com/technologies/ads">how Google uses data from ads</a> and <a href="https://policies.google.com/privacy">Google&rsquo;s privacy policy</a>.</li>
 </ul>
 
 <h2>Permissions</h2>
@@ -66,7 +77,7 @@ table{border-collapse:collapse;width:100%;font-size:.92rem}td,th{border:1px soli
 <li>Precise and approximate location while you use the app, and a foreground service of type location, to share your position with your group and to navigate.</li>
 <li>Notifications: the permanent sharing notification and alerts (cars falling behind, someone waiting, shared points, arrival) and, if you allow it, alerts from your groups when the app is closed. The app asks first, only once you are inside a group, and you can refuse.</li>
 <li>Camera: to scan a group&rsquo;s QR code.</li>
-<li>Internet and network state, wake lock (so sharing keeps working with the screen off), vibration.</li>
+<li>Internet and network state, wake lock (so sharing keeps working with the screen off), vibration, and the advertising ID (<code>AD_ID</code>) permission used by the ads described above.</li>
 </ul>
 
 <h2>Legal basis (EU/EEA)</h2>
@@ -84,14 +95,14 @@ table{border-collapse:collapse;width:100%;font-size:.92rem}td,th{border:1px soli
 <hr>
 <div id="es" lang="es">
 <h1>Alongo: política de privacidad</h1>
-<p><strong>App:</strong> Alongo, viajes en grupo por carretera con un mapa en vivo, para Android (<code>com.tlldevelopers.convoy</code>), de TLL Studios (TLL Developers). Última actualización: 07/12/2026 (revisada: proveedor de rutas cambiado a la API de rutas de Google, ruta guardada temporalmente y compartida con el grupo).</p>
+<p><strong>App:</strong> Alongo, viajes en grupo por carretera con un mapa en vivo, para Android (<code>com.tlldevelopers.convoy</code>), de TLL Studios (TLL Developers). Última actualización: 07/12/2026 (revisada: anuncios y compra «Quitar anuncios» añadidos; proveedor de rutas cambiado a la API de rutas de Google, ruta guardada temporalmente y compartida con el grupo).</p>
 <p><strong>Responsable:</strong> TLL Studios (TLL Developers). Contacto: <a href="mailto:tll.developers.apps@gmail.com?subject=Alongo%20privacidad">tll.developers.apps@gmail.com</a>.</p>
 
 <h2>Resumen</h2>
 <ul>
 <li>Alongo permite que los miembros de un grupo se vean en un mapa mientras viajan. Tu ubicación precisa solo se comparte cuando empiezas a compartir, solo con los miembros de ese grupo, y se detiene cuando paras, cuando llegas o cuando caduca tu sesión.</li>
-<li>Sin anuncios, sin identificadores publicitarios y sin registro (no pide correo, teléfono ni contraseña). Alongo envía informes de fallos y unos pocos eventos de uso anónimos (ver «Informes de fallos y uso anónimo» más abajo), que puedes desactivar en Ajustes.</li>
-<li>No vendemos tus datos ni los usamos nunca para publicidad.</li>
+<li>Sin registro (no pide correo, teléfono ni contraseña). Alongo muestra anuncios de Google AdMob en la lista de grupos y en Ajustes, y a veces un anuncio a pantalla completa con el coche parado (ver «Publicidad» más abajo). Nunca hay anuncios mientras navegas, con el coche en movimiento ni en Android Auto, y una compra única los quita. Alongo también envía informes de fallos y unos pocos eventos de uso anónimos, que puedes desactivar en Ajustes.</li>
+<li>No vendemos tus datos. Tu posición, tu nombre y tu grupo no se usan nunca para elegir ni mostrar anuncios.</li>
 <li>Alongo está pensada para personas de 16 años o más.</li>
 </ul>
 
@@ -116,7 +127,7 @@ table{border-collapse:collapse;width:100%;font-size:.92rem}td,th{border:1px soli
 <p>Alongo pide la ubicación solo «mientras se usa la app» y usa un servicio en primer plano con notificación permanente y botón Parar mientras compartes. Nunca pide ubicación en segundo plano.</p>
 
 <h2>Quién lo ve</h2>
-<p>Solo los miembros de tu grupo pueden leer los datos del grupo y cada miembro solo puede escribir su propia posición y sus datos; las reglas las aplica la base de datos. Quien tenga el enlace o el código de invitación puede unirse, así que compártelo solo con gente de confianza; los administradores pueden cambiar el código (el anterior deja de valer) y expulsar miembros. Los datos se guardan en Google Firebase Realtime Database en Europa (europe-west1) y se cifran en tránsito (TLS). No usamos los datos para publicidad y no los vendemos.</p>
+<p>Solo los miembros de tu grupo pueden leer los datos del grupo y cada miembro solo puede escribir su propia posición y sus datos; las reglas las aplica la base de datos. Quien tenga el enlace o el código de invitación puede unirse, así que compártelo solo con gente de confianza; los administradores pueden cambiar el código (el anterior deja de valer) y expulsar miembros. Los datos se guardan en Google Firebase Realtime Database en Europa (europe-west1) y se cifran en tránsito (TLS). No usamos los datos del grupo para publicidad y no los vendemos.</p>
 
 <h2>Navegación y servicios de terceros</h2>
 <ul>
@@ -125,9 +136,20 @@ table{border-collapse:collapse;width:100%;font-size:.92rem}td,th{border:1px soli
 <li><strong>OpenFreeMap / OpenStreetMap:</strong> los mosaicos del mapa se descargan de los servidores de OpenFreeMap, que reciben tu dirección IP y la zona que ves. Datos del mapa &copy; colaboradores de OpenStreetMap.</li>
 <li><strong>API de rutas de Google Maps Platform</strong> (Google actúa como nuestro proveedor de servicio): mientras compartes, tu móvil envía a Google las coordenadas de tu posición y del destino del grupo para calcular tu ruta con el tráfico en vivo. Google responde con la línea de la ruta, la distancia y el tiempo de viaje. Alongo <strong>guarda esa ruta temporalmente</strong> (línea, distancia, tiempo y el momento del cálculo) en la base de datos del grupo y <strong>la comparte con los miembros de tu grupo</strong>, que la ven en el mapa y la usan para mostrar tu hora de llegada. Se borra al dejar de compartir o al llegar y, en todo caso, como máximo 24 horas después de terminar el viaje. Solo se muestra dentro de Alongo a los miembros de tu grupo y no se usa para nada más. No se envía nombre, grupo ni código a Google. Google trata las coordenadas según la <a href="https://policies.google.com/privacy?hl=es">Política de Privacidad de Google</a> y las condiciones de Google Maps Platform.</li>
 <li><strong>Photon (búsqueda):</strong> al buscar un destino, el texto que escribes se envía al geocodificador Photon de Komoot para obtener sugerencias y coordenadas. No se envía tu nombre ni tu grupo. Si pegas un enlace corto de Google Maps, la app abre ese enlace para leer las coordenadas.</li>
-<li><strong>Informes de fallos y uso anónimo</strong> (Firebase Crashlytics y Google Analytics para Firebase): trazas de fallos y datos básicos del dispositivo (modelo, versión de Android y de la app) y unos pocos eventos sin ninguna posición, nombre, grupo ni código (ruta iniciada, llegada, conexión perdida y recuperada, error del servicio, exención de batería concedida o denegada). Alongo no usa el ID de publicidad. Usan un identificador de instalación de Firebase. Puedes desactivarlo en Ajustes («Informes de errores y uso anónimo»).</li>
+<li><strong>Informes de fallos y uso anónimo</strong> (Firebase Crashlytics y Google Analytics para Firebase): trazas de fallos y datos básicos del dispositivo (modelo, versión de Android y de la app) y unos pocos eventos sin ninguna posición, nombre, grupo ni código (ruta iniciada, llegada, conexión perdida y recuperada, error del servicio, exención de batería concedida o denegada). Usan un identificador de instalación de Firebase. Puedes desactivarlo en Ajustes («Informes de errores y uso anónimo»).</li>
+<li><strong>Publicidad (Google AdMob) y «Quitar anuncios» (Google Play Billing):</strong> ver la sección «Publicidad» más abajo.</li>
 <li><strong>Google Maps (opcional, fuera de la app):</strong> «Abrir en Google Maps» abre Google Maps con el destino.</li>
 <li><strong>WhatsApp y otras apps:</strong> cuando compartes una invitación o una tarjeta del viaje, el contenido que eliges va a la app que escojas, con su propia política.</li>
+</ul>
+
+<h2 id="publicidad">Publicidad</h2>
+<p>Alongo es gratuita y muestra anuncios de <strong>Google AdMob</strong>:</p>
+<ul>
+<li><strong>Dónde:</strong> un banner pequeño al pie de la lista de grupos y de Ajustes, y a veces un anuncio a pantalla completa al llegar o justo antes de empezar a navegar (antes de que arranque la guía). Solo se muestran con el vehículo parado (menos de 5 km/h). <strong>Nunca</strong> durante la guía paso a paso, con el coche en movimiento, en el mapa del viaje, en Android Auto ni en tu primera sesión. Como máximo un anuncio a pantalla completa cada 15 minutos.</li>
+<li><strong>Qué recibe AdMob:</strong> para servir y medir anuncios, el SDK de Google Mobile Ads recoge tu <strong>ID de publicidad</strong> (si no lo has restablecido o eliminado en los ajustes de Android), dirección IP, ubicación aproximada derivada de ella, datos del dispositivo y de la app e interacciones con los anuncios (impresiones, clics), y puede usar cookies o identificadores similares. Alongo <strong>no envía a AdMob tu posición precisa, tu nombre, tu grupo ni ningún dato del grupo</strong>.</li>
+<li><strong>Consentimiento:</strong> en el EEE, el Reino Unido y Suiza, Alongo te pide consentimiento con el formulario de Google (UMP, una plataforma de gestión del consentimiento certificada) antes de mostrar anuncios, y puedes cambiar tu elección en cualquier momento en <strong>Ajustes &gt; Opciones de privacidad de anuncios</strong>. En el resto de países los anuncios pueden ser personalizados; puedes desactivarlo en los ajustes de Android (Google &gt; Anuncios) o restablecer tu ID de publicidad.</li>
+<li><strong>Quitar anuncios:</strong> una compra única en Google Play elimina los banners y los anuncios a pantalla completa. El pago lo gestiona por completo Google Play; Alongo nunca ve tus datos de pago, solo si la compra es válida. Usa «Restaurar compra» en Ajustes tras reinstalar.</li>
+<li>Más información: <a href="https://policies.google.com/technologies/ads">cómo usa Google los datos de los anuncios</a> y la <a href="https://policies.google.com/privacy">política de privacidad de Google</a>.</li>
 </ul>
 
 <h2>Permisos</h2>
@@ -135,7 +157,7 @@ table{border-collapse:collapse;width:100%;font-size:.92rem}td,th{border:1px soli
 <li>Ubicación precisa y aproximada mientras usas la app, y un servicio en primer plano de tipo ubicación, para compartir tu posición con tu grupo y navegar.</li>
 <li>Notificaciones: la notificación permanente de compartir y los avisos (coche que se queda atrás, alguien espera, puntos compartidos, llegada) y, si lo permites, los avisos de tus grupos con la app cerrada. La app te lo pregunta antes, solo cuando ya estás dentro de un grupo, y puedes rechazarlo.</li>
 <li>Cámara: para escanear el código QR de un grupo.</li>
-<li>Internet y estado de la red, mantener activo el procesador (para seguir compartiendo con la pantalla apagada) y vibración.</li>
+<li>Internet y estado de la red, mantener activo el procesador (para seguir compartiendo con la pantalla apagada), vibración y el permiso del ID de publicidad (<code>AD_ID</code>) que usan los anuncios descritos arriba.</li>
 </ul>
 
 <h2>Base legal (UE/EEE)</h2>
