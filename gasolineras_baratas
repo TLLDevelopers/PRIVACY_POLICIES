@@ -1,6 +1,6 @@
 Política de Privacidad
 
-Última actualización: 30/10/2026
+Última actualización: 20/12/2026
 
 Esta aplicación (“la App”) ha sido desarrollada con el objetivo de ayudar al usuario a encontrar las gasolineras más cercanas y/o más económicas en función de su ubicación y de la ruta seleccionada.
 
@@ -24,7 +24,9 @@ Mostrar gasolineras cercanas.
 
 Calcular la gasolinera más económica en la ruta.
 
-En ningún caso la App almacena ni comparte tu ubicación en servidores propios.
+En ningún caso la App envía tus coordenadas a servidores propios ni las almacena en ellos.
+
+Origen de los precios: la App los descarga del servicio público del Ministerio (energia.serviciosmin.gob.es y, como respaldo, sedeaplicaciones.minetur.gob.es). Desde la versión 1.3.3, si ese servicio no responde, la App descarga la última copia de los precios desde nuestra web, gasolinerasdehoy.es (alojada en Cloudflare). Esa petición indica solo la provincia consultada, que puede deducirse de tu ubicación; no incluye tus coordenadas ni ningún identificador tuyo. Como en cualquier conexión a internet, el servidor recibe la dirección IP y datos técnicos. No los usamos para identificarte.
 
 3. Compartición de datos con terceros
 
