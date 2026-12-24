@@ -21,7 +21,7 @@ hr{margin:3em 0;border:0;border-top:1px solid #ccc}
 
 <h2>Summary</h2>
 <ul>
-<li>No account and no sign-up. No chat, no photos, nothing you write is sent to us.</li>
+<li>No sign-up. The weekly league uses an anonymous ID, with no personal details. No chat, no photos, nothing you write is sent to us.</li>
 <li>Your progress (levels, stars, coins, settings) is stored on your phone.</li>
 <li>Free to play with ads from Google AdMob: ads between levels and optional reward videos you choose to watch. No banners.</li>
 <li>Optional one-time purchases, processed by Google Play: remove the ads between levels, magnifier (hint) packs and, from version 1.2, a full pack with no ads and unlimited magnifiers.</li>
@@ -34,6 +34,7 @@ hr{margin:3em 0;border:0;border-top:1px solid #ccc}
 <p><strong>Crash reports (Firebase Crashlytics).</strong> If the app fails, it sends a technical report (error trace, device model, system version and an installation identifier) so we can fix it.</p>
 
 <p><strong>"You beat N %" (from version 1.2).</strong> The first time you complete a level, or the daily challenge, the app adds one to an anonymous counter for that level or day, in the 5-second time range you finished in, and reads the counter back to work out the percentage. The counters are stored in Google Cloud Firestore and hold only numbers of players per time range: no name, account, installation or device identifier, so a time cannot be linked to you or deleted individually. As with any internet request, Google receives your IP address to deliver it. Nothing is sent for replays, for "No rush", for the neighbours' errands or for the new games.</p>
+<p><strong>Weekly league (from version 1.4).</strong> When you score league points, the app signs you in anonymously (Firebase Authentication) and adds you to the week's table in Google Cloud Firestore. It stores a random user ID, your points of that week, the points added that day and the time of the last update. No name, email or text typed by you is collected. Other players see your points next to an automatically generated nickname. You can leave the league on its screen: your entry is deleted and nothing more is sent. Each week's data is deleted within 60 days. To delete the anonymous ID sooner, write to the contact below.</p>
 <p><strong>Reminders, sharing and rating (from version 1.2).</strong> The daily challenge reminder is optional, needs your permission and is scheduled on your phone; we send no push messages for it. Sharing a result only happens when you tap Share and choose where. The rating window is Google Play's own.</p>
 
 <h2>Ads and consent</h2>
@@ -47,7 +48,7 @@ hr{margin:3em 0;border:0;border-top:1px solid #ccc}
 <li><strong>Google AdMob and User Messaging Platform:</strong> advertising, fraud prevention and consent.</li>
 <li><strong>Firebase Analytics and Crashlytics (Google):</strong> statistics and crash reports.</li>
 <li><strong>Google Play Billing:</strong> the optional purchases.</li>
-<li><strong>Firebase Remote Config and Cloud Firestore (Google):</strong> switching features on or off and the anonymous time counters.</li>
+<li><strong>Firebase Remote Config, Authentication and Cloud Firestore (Google):</strong> switching features on or off, the anonymous time counters and the weekly league.</li>
 </ul>
 <p>Data sent to these services is encrypted in transit.</p>
 
@@ -55,7 +56,7 @@ hr{margin:3em 0;border:0;border-top:1px solid #ccc}
 <p>The game is not directed to children under 13 and we do not knowingly collect personal information from them.</p>
 
 <h2>Your rights and data deletion</h2>
-<p>The app has no accounts and we keep no database of players (only the anonymous time counters described above). Uninstall the app to remove everything stored on your phone. For any request about access or deletion of data processed by the services above, or any question, write to <a href="mailto:tll.developers.apps@gmail.com?subject=Find%20the%20Things%20privacy">tll.developers.apps@gmail.com</a>. You may also complain to your data protection authority.</p>
+<p>The app has no sign-up accounts. The only player data we keep are the weekly league entries described above (anonymous ID and points) and the anonymous time counters. Uninstall the app to remove everything stored on your phone. For any request about access or deletion of data processed by the services above, or any question, write to <a href="mailto:tll.developers.apps@gmail.com?subject=Find%20the%20Things%20privacy">tll.developers.apps@gmail.com</a>. You may also complain to your data protection authority.</p>
 
 <h2>Changes</h2>
 <p>We may update this policy. The date at the top shows the latest version.</p>
@@ -70,7 +71,7 @@ hr{margin:3em 0;border:0;border-top:1px solid #ccc}
 
 <h2>Resumen</h2>
 <ul>
-<li>Sin cuenta ni registro. Sin chat ni fotos; nada de lo que escribas nos llega.</li>
+<li>Sin registro. La liga semanal usa un identificador anónimo, sin datos personales. Sin chat ni fotos; nada de lo que escribas nos llega.</li>
 <li>Tu progreso (niveles, estrellas, monedas, ajustes) se guarda en tu móvil.</li>
 <li>Gratis con anuncios de Google AdMob: anuncios entre niveles y vídeos con premio que tú eliges ver. Sin banners.</li>
 <li>Compras opcionales de un solo pago, gestionadas por Google Play: quitar los anuncios entre niveles, packs de lupas (pistas) y, desde la versión 1.2, un pack completo sin anuncios y con lupas ilimitadas.</li>
@@ -83,6 +84,7 @@ hr{margin:3em 0;border:0;border-top:1px solid #ccc}
 <p><strong>Informes de fallos (Firebase Crashlytics).</strong> Si la app falla, envía un informe técnico (traza del error, modelo, versión del sistema e identificador de instalación) para que podamos arreglarlo.</p>
 
 <p><strong>«Has superado al N %» (desde la versión 1.2).</strong> La primera vez que completas un nivel, o el reto diario, la app suma uno a un contador anónimo de ese nivel o de ese día, en el tramo de 5 segundos en el que has terminado, y lee el contador para calcular el porcentaje. Los contadores se guardan en Google Cloud Firestore y solo contienen cuántos jugadores hay en cada tramo: ni nombre, ni cuenta, ni identificador de instalación o del dispositivo, así que un tiempo no se puede relacionar contigo ni borrar por separado. Como en cualquier petición por internet, Google recibe tu dirección IP para entregarla. No se envía nada al repetir un nivel, en «Sin prisa», en los encargos de los vecinos ni en los juegos nuevos.</p>
+<p><strong>Liga semanal (desde la versión 1.4).</strong> Cuando sumas puntos de liga, la app te identifica de forma anónima (Firebase Authentication) y te añade a la tabla de la semana en Google Cloud Firestore. Guarda un identificador aleatorio, tus puntos de esa semana, los sumados ese día y la hora de la última subida. No se recogen nombre, correo ni texto escrito por ti. Los demás jugadores ven tus puntos junto a un apodo generado automáticamente. Puedes salir de la liga en su pantalla: tu entrada se borra y no se envía nada más. Los datos de cada semana se borran en 60 días como máximo. Para borrar antes el identificador anónimo, escribe al contacto de abajo.</p>
 <p><strong>Avisos, compartir y valorar (desde la versión 1.2).</strong> El recordatorio del reto diario es opcional, pide tu permiso y se programa en tu móvil; no enviamos mensajes push para él. Un resultado solo se comparte cuando tocas Compartir y eliges dónde. La ventana de valoración es la de Google Play.</p>
 
 <h2>Anuncios y consentimiento</h2>
@@ -96,7 +98,7 @@ hr{margin:3em 0;border:0;border-top:1px solid #ccc}
 <li><strong>Google AdMob y User Messaging Platform:</strong> publicidad, prevención del fraude y consentimiento.</li>
 <li><strong>Firebase Analytics y Crashlytics (Google):</strong> estadísticas e informes de fallos.</li>
 <li><strong>Google Play Billing:</strong> las compras opcionales.</li>
-<li><strong>Firebase Remote Config y Cloud Firestore (Google):</strong> encender o apagar funciones y los contadores anónimos de tiempos.</li>
+<li><strong>Firebase Remote Config, Authentication y Cloud Firestore (Google):</strong> encender o apagar funciones, los contadores anónimos de tiempos y la liga semanal.</li>
 </ul>
 <p>Los datos enviados a estos servicios viajan cifrados.</p>
 
@@ -104,7 +106,7 @@ hr{margin:3em 0;border:0;border-top:1px solid #ccc}
 <p>El juego no está dirigido a menores de 13 años y no recogemos a sabiendas información personal suya.</p>
 
 <h2>Tus derechos y borrado de datos</h2>
-<p>La app no tiene cuentas y no guardamos ninguna base de jugadores (solo los contadores anónimos de tiempos descritos arriba). Al desinstalarla se borra todo lo guardado en tu móvil. Para cualquier petición de acceso o borrado de datos tratados por esos servicios, o cualquier duda, escribe a <a href="mailto:tll.developers.apps@gmail.com?subject=Find%20the%20Things%20privacidad">tll.developers.apps@gmail.com</a>. También puedes reclamar ante tu autoridad de protección de datos.</p>
+<p>La app no tiene cuentas con registro. Los únicos datos de jugadores que guardamos son las entradas de la liga semanal descritas arriba (identificador anónimo y puntos) y los contadores anónimos de tiempos. Al desinstalarla se borra todo lo guardado en tu móvil. Para cualquier petición de acceso o borrado de datos tratados por esos servicios, o cualquier duda, escribe a <a href="mailto:tll.developers.apps@gmail.com?subject=Find%20the%20Things%20privacidad">tll.developers.apps@gmail.com</a>. También puedes reclamar ante tu autoridad de protección de datos.</p>
 
 <h2>Cambios</h2>
 <p>Podemos actualizar esta política. La fecha de arriba indica la última versión.</p>
